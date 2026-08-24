@@ -1,13 +1,13 @@
 {
   "$schema": "https://railway.app/railway.schema.json",
-  "build": {
-    "builder": "DOCKERFILE"
-  },
   "services": [
     {
       "name": "telegram-gift-api",
       "source": {
         "root": "telegram-gift-api"
+      },
+      "build": {
+        "builder": "DOCKERFILE"
       },
       "ports": [
         {
@@ -30,6 +30,9 @@
       "source": {
         "root": "tonsend"
       },
+      "build": {
+        "builder": "DOCKERFILE"
+      },
       "ports": [
         {
           "port": 8001,
@@ -45,6 +48,9 @@
       "name": "usdtsend",
       "source": {
         "root": "usdtsend"
+      },
+      "build": {
+        "builder": "DOCKERFILE"
       },
       "ports": [
         {
@@ -62,6 +68,9 @@
       "source": {
         "root": "checkdetails"
       },
+      "build": {
+        "builder": "DOCKERFILE"
+      },
       "ports": [
         {
           "port": 8003,
@@ -77,6 +86,9 @@
       "name": "zenwallet",
       "source": {
         "root": "zenwallet"
+      },
+      "build": {
+        "builder": "DOCKERFILE"
       },
       "ports": [
         {
