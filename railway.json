@@ -2,30 +2,6 @@
   "$schema": "https://railway.app/railway.schema.json",
   "services": [
     {
-      "name": "telegram-gift-api",
-      "source": {
-        "root": "telegram-gift-api"
-      },
-      "build": {
-        "builder": "DOCKERFILE"
-      },
-      "ports": [
-        {
-          "port": 8000,
-          "protocol": "tcp"
-        }
-      ],
-      "variables": {
-        "API_ID": "35648548",
-        "API_HASH": "7cb954d06d962e181fb1717fe1a486a8",
-        "BOT_TOKEN": "8615958250:AAHlWEzrAPA9ESJXCTA_7QP5eOr0O3HLTqw",
-        "SESSION_DIR": "/app/sessions"
-      },
-      "healthcheck": {
-        "path": "/docs"
-      }
-    },
-    {
       "name": "tonsend",
       "source": {
         "root": "tonsend"
