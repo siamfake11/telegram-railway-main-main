@@ -2,25 +2,6 @@
   "$schema": "https://railway.app/railway.schema.json",
   "services": [
     {
-      "name": "tonsend",
-      "source": {
-        "root": "tonsend"
-      },
-      "build": {
-        "builder": "DOCKERFILE"
-      },
-      "ports": [
-        {
-          "port": 8001,
-          "protocol": "tcp"
-        }
-      ],
-      "variables": {},
-      "healthcheck": {
-        "path": "/docs"
-      }
-    },
-    {
       "name": "usdtsend",
       "source": {
         "root": "usdtsend"
@@ -31,44 +12,6 @@
       "ports": [
         {
           "port": 8002,
-          "protocol": "tcp"
-        }
-      ],
-      "variables": {},
-      "healthcheck": {
-        "path": "/health"
-      }
-    },
-    {
-      "name": "checkdetails",
-      "source": {
-        "root": "checkdetails"
-      },
-      "build": {
-        "builder": "DOCKERFILE"
-      },
-      "ports": [
-        {
-          "port": 8003,
-          "protocol": "tcp"
-        }
-      ],
-      "variables": {},
-      "healthcheck": {
-        "path": "/"
-      }
-    },
-    {
-      "name": "zenwallet",
-      "source": {
-        "root": "zenwallet"
-      },
-      "build": {
-        "builder": "DOCKERFILE"
-      },
-      "ports": [
-        {
-          "port": 8004,
           "protocol": "tcp"
         }
       ],
